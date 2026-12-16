@@ -2,8 +2,8 @@
 
 Order dispatch and live tracking backend. India AI Open Round 2, Software Engineer (Backend), Build.
 
-- **API base URL:** LIVE_URL/api
-- **OpenAPI docs:** LIVE_URL/docs (spec at LIVE_URL/openapi.json)
+- **API base URL:** https://d1gn7x7lxs845i.cloudfront.net/api
+- **OpenAPI docs:** https://d1gn7x7lxs845i.cloudfront.net/docs (spec at https://d1gn7x7lxs845i.cloudfront.net/openapi.json)
 - **Tracking:** `GET /api/orders/:id/track` (Server-Sent Events: `snapshot`, `status`, `assigned`, `location` with `eta_minutes`, `payment`)
 
 ## Test logins
